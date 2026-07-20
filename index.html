@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlphaVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contanier">
+    <select id="select" onclick="none.disabled = 'true'">
+      <option value="" id="none">Choose your preferred currency in the app</option>
+      <option value="usd">Dollar</option>
+      <option value="euro">Euro</option>
+    </select>
+    <input type="number" id="inp1" placeholder="Enter the maximum financial goal">
+    <input type="number" id="inp2" placeholder="Enter the time period in years">
+    <input type="number" id="inp3" placeholder="Enter Available liquid balances">
+    <input type="number" id="inp4" placeholder="Enter Total value of current investments">
+    <input type="number" id="inp5" placeholder="Enter Total monthly income">
+    <input type="number" id="inp6" placeholder="Enter Planned monthly investment rate">
+    <input type="number" id="inp7" placeholder="Enter Estimated monthly expenses">
+    <button id="btn">Go To Dashboard</button>
+    <h3 id="h3"></h3>
+  </div>
+  <div id="Dashboard">
+    <header id="header">
+      <div class="brand-group">
+        <h3>Alpha Vault</h3>
+        <h4 id="h4"></h4>
+        <h2 id="h2"></h2>
+      </div>
+      <button id="rest">Delete all information</button>
+
+    </header>
+      <div class="cards-row">
+      <div class="card1">
+        <h1 id="net-worth-display">Your current net worth is: <span id="span1"></span></h1>
+      </div>
+      <div class="card2">
+        <h1>The remaining amount to achieve your goal: <span id="span2"></span></h1>
+      </div>
+      <div class="card3">
+        <h1>You save a monthly amount of: <span id="span3"></span></h1>
+      </div>
+      <div class="card4">
+        <h1>Your financial security measure in months: <span id="span4"></span></h1>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

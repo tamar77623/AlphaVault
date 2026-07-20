@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #0d1117;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.contanier{
+    width: 100%;
+    max-width: 600px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.45);
+}
+
+input,select{
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    background: #0d1117;
+    color: #f0f6fc;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+input::placeholder{
+    color: #8b949e;
+}
+
+input:focus{
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 4px rgba(88,166,255,.15);
+}
+
+button,#rest{
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    background: linear-gradient(135deg,#238636,#2ea043);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover,#rest:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(46,160,67,.35);
+}
+
+button:active,#rest:active{
+    transform: scale(.98);
+}
+#rest{
+    width: 200px;
+    height: 60px;
+}
+@media (max-width:600px){
+    .contanier{
+        padding: 25px;
+    }
+
+    input,
+    button{
+        font-size: 14px;
+    }
+}
+h3{
+    text-align: center;
+    margin: 5px;
+    color: white;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+}
+#Dashboard {
+    display: none; /* يبقى مخفياً حتى تقوم الجافا سكريبت بإظهاره */
+    padding-top: 80px;
+}
+#Dashboard header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 20px 40px;
+    background-color: #111111;
+    border-bottom: 1px solid #353434;
+}
+h3{
+    color: white;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.brand-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+}
+.brand-group h4 {
+    font-size: 14px;
+    color: cornsilk;
+    margin: 0;
+}
+.brand-group h2 {
+    font-size: 22px;
+    color: cornsilk;
+    text-transform: capitalize;
+    margin-top: 4px;
+}
+/* تنسيق وعاء الداشبورد الرئيسي */
+#Dashboard {
+    display: none;
+    padding-top: 120px; /* مسافة أمان ممتازة لتنزل الكروت أسفل الهيدر تماماً */
+    width: 100%;
+}
+
+/* تنسيق الهيدر الثابت في الأعلى */
+#header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between; /* دفع الحاوية النصية لليسار وزر الحذف لليمين */
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #111111;
+    border-bottom: 1px solid #353434;
+}
+
+/* تنسيق النصوص داخل الهيدر لتظهر مرتبة عمودياً */
+.brand-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.brand-group h3 {
+    font-size: 22px;
+    color: cornsilk;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.brand-group h4, .brand-group h2 {
+    font-size: 14px;
+    color: #888888;
+    margin: 0;
+}
+
+/* تنسيق صف الكروت الإجمالي للتأكد من المحاذاة */
+.cards-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* تجعل الكروت بنفس الارتفاع تلقائياً */
+    flex-wrap: wrap;
+    gap: 20px; /* مسافة متساوية بين الكروت بدلاً من الـ margin العشوائي */
+    padding: 20px;
+}
+
+/* تنسيق الكارد المطور - الفخامة المكتومة */
+.card1, .card2, .card3, .card4 {
+    background-color: #161616; /* لون داكن أنعم من الأسود الصافي */
+    border: 1px solid #262626; /* حواف خفيفة جداً تبرز الكارد */
+    border-radius: 16px; /* حواف دائرية عصرية ومريحة للعين */
+    width: 28%; /* عرض متناسق يترك مساحة للـ gap */
+    min-width: 280px; /* لحماية الكارد من الانضغاط في الشاشات الصغيرة */
+    padding: 28px; /* مساحة داخلية متوازنة تمنح النص متنفساً */
+    
+    /* نظام توزيع داخلي ذكي */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* يوزع النص في الأعلى والأرقام في الأسفل */
+    gap: 16px; 
+    
+    /* ظلال ناعمة وسلسة جداً غير مزعجة */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* حركة خفيفة عند تمرير الماوس تزيد من إحساس التفاعلية الاحترافية */
+.card1:hover, .card2:hover, .card3:hover, .card4:hover {
+    transform: translateY(-4px);
+    border-color: #333333;
+}
+
+/* تنسيق العنوان الداخلي للكارد (اسم الميزة مثل: الثروة الحالية، مقياس الأمان) */
+.card1 p, .card2 p, .card3 p, .card4 p {
+    color: #8e8e93; /* لون رمادي ناعم لجعل العنوان خافتاً ومريحاً للعين */
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase; /* لمسة جمالية تجعل الخطوط تبدو كمنصات بلومبرج المالية */
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* تنسيق الأرقام والنتائج المالية الضخمة (الفخامة الحقيقية) */
+.card1 h1, .card2 h1, .card3 h1, .card4 h1 {
+    color: #ffffff; /* اللون الأبيض الناصع مخصص فقط للأرقام المهمة */
+    font-size: 32px; /* حجم خط ضخم وواضح يشد العين فوراً */
+    font-weight: 700;
+    letter-spacing: -0.5px; /* تضييق المسافة بين الأرقام يعطي طابعاً احترافياً كالتطبيقات العالمية */
+    margin: 0;
+}
+
+/* كلاس إضافي يمكنك وضعه لرسائل التنبيه أو مقارنة الأداء بالأسفل */
+.card-footer-text {
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #262626; /* خط فاصل خفيف جداً داخل الكارد للرسائل الاستشارية */
+}
